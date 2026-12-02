@@ -2,6 +2,7 @@
 using System.Drawing;
 using System.Dynamic;
 using System.Numerics;
+using System.Runtime.Intrinsics.X86;
 using System.Timers;
 
 namespace GNet38_C_Basics01
@@ -72,9 +73,27 @@ namespace GNet38_C_Basics01
 
             #region Q7
             //Given string pagesText = "464";, convert it into an int using the Convert class.
-            string pagesText = "464";
-            int pagesInt = Convert.ToInt32(pagesText);
-            Console.WriteLine(pagesInt);
+            //string pagesText = "464";
+            //int pagesInt = Convert.ToInt32(pagesText);
+            //Console.WriteLine(pagesInt);
+            #endregion
+
+            #region Q8
+            //Given string yearText = "2023";, convert it using int.Parse().
+            //Then given string badText = "abc";,use int.TryParse() to safely try converting it,
+            //and print "Invalid number" if it fails
+            string yearText = "2023";
+            int yearInt = int.Parse(yearText);
+            Console.WriteLine(yearInt);
+            string badText = "abc";
+            if(int.TryParse(badText, out int badInt))
+            {
+                Console.WriteLine(badInt);
+            }
+            else
+            {
+                Console.WriteLine("Invalid number");
+            }
             #endregion
         }
 }
