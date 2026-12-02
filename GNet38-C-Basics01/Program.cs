@@ -4,6 +4,7 @@ using System.Dynamic;
 using System.Numerics;
 using System.Runtime.Intrinsics.X86;
 using System.Timers;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace GNet38_C_Basics01
 {
@@ -82,19 +83,27 @@ namespace GNet38_C_Basics01
             //Given string yearText = "2023";, convert it using int.Parse().
             //Then given string badText = "abc";,use int.TryParse() to safely try converting it,
             //and print "Invalid number" if it fails
-            string yearText = "2023";
-            int yearInt = int.Parse(yearText);
-            Console.WriteLine(yearInt);
-            string badText = "abc";
-            if(int.TryParse(badText, out int badInt))
-            {
-                Console.WriteLine(badInt);
-            }
-            else
-            {
-                Console.WriteLine("Invalid number");
-            }
+            //string yearText = "2023";
+            //int yearInt = int.Parse(yearText);
+            //Console.WriteLine(yearInt);
+            //string badText = "abc";
+            //if(int.TryParse(badText, out int badInt))
+            //{
+            //    Console.WriteLine(badInt);
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Invalid number");
+            //}
+            #endregion
+
+            #region Q9
+            //Given int pages = 464;, convert it into a string using ToString() and print its type using GetType() to prove it's now a string.
+            int pages = 464;
+            string pagesString = pages.ToString();
+            Console.WriteLine(pagesString);
+            Console.WriteLine(pagesString.GetType());
             #endregion
         }
-}
+    }
 }
