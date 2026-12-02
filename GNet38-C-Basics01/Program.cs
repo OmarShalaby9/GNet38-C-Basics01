@@ -1,5 +1,7 @@
 ﻿using System.Drawing;
 using System.Dynamic;
+using System.Numerics;
+using System.Timers;
 
 namespace GNet38_C_Basics01
 {
@@ -18,15 +20,20 @@ namespace GNet38_C_Basics01
 
             #region Q2
             //Using the Book class above, print the result of calling ToString(), Equals() (compare book with itself), GetHashCode(), and GetType() on book.
-            Books B1 = new Books();
+            //Books B1 = new Books();
+            //B1.Title = "The Great Gatsby";
+            //B1.Pages = 180;
 
-            B1.Title = "The Great Gatsby";
-            B1.Pages = 180;
+            //Console.WriteLine(B1.ToString());
+            //Console.WriteLine(B1.Equals(B1));
+            //Console.WriteLine(B1.GetHashCode());
+            //Console.WriteLine(B1.GetType());
+            #endregion
 
-            Console.WriteLine(B1.ToString());
-            Console.WriteLine(B1.Equals(B1));
-            Console.WriteLine(B1.GetHashCode());
-            Console.WriteLine(B1.GetType());
+            #region Q3
+            //Look at the line below.Is it a compile - time error, a runtime error, or a logical error? Fix it. int pages = "464";
+            // it's a compile-time error
+            int pages = 464;
             #endregion
         }
 }
