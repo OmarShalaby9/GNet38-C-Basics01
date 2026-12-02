@@ -65,9 +65,16 @@ namespace GNet38_C_Basics01
 
             #region Q6
             //Declare a double price = 49.99; then convert it into an int using a cast.
-            double price = 49.99;
-            int priceInt = (int)price;
-            Console.WriteLine(priceInt);
+            //double price = 49.99;
+            //int priceInt = (int)price;
+            //Console.WriteLine(priceInt);
+            #endregion
+
+            #region Q7
+            //Given string pagesText = "464";, convert it into an int using the Convert class.
+            string pagesText = "464";
+            int pagesInt = Convert.ToInt32(pagesText);
+            Console.WriteLine(pagesInt);
             #endregion
         }
 }
