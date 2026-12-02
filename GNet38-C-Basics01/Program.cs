@@ -99,10 +99,18 @@ namespace GNet38_C_Basics01
 
             #region Q9
             //Given int pages = 464;, convert it into a string using ToString() and print its type using GetType() to prove it's now a string.
-            int pages = 464;
-            string pagesString = pages.ToString();
-            Console.WriteLine(pagesString);
-            Console.WriteLine(pagesString.GetType());
+            //int pages = 464;
+            //string pagesString = pages.ToString();
+            //Console.WriteLine(pagesString);
+            //Console.WriteLine(pagesString.GetType());
+            #endregion
+            #region Q10
+            //Declare int copies = 100;. Box it into an object variable, then unbox it back into a new int variable, and print both.
+            int copies = 100;
+            object obj = copies; 
+            int newCopies = (int)obj;
+            Console.WriteLine(obj);
+            Console.WriteLine(newCopies);
             #endregion
         }
     }
